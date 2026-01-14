@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- App -->
+    <string name="app_name">Proyecto3RickAndMorty</string>
+
+    <!-- Drawer -->
+    <string name="open_drawer">Abrir menú</string>
+    <string name="close_drawer">Cerrar menú</string>
+
+    <!-- Menú lateral -->
+    <string name="menu_episodes">Episodios</string>
+    <string name="menu_stats">Estadísticas</string>
+    <string name="menu_settings">Ajustes</string>
+    <string name="menu_about">Acerca de</string>
+
+    <!-- Episodios -->
+    <string name="only_viewed">Solo vistos</string>
+    <string name="mark_as_viewed">Marcar como visto</string>
+    <string name="characters">Personajes</string>
+
+    <!-- Ajustes -->
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_language">Idioma</string>
+    <string name="settings_spanish">Español</string>
+    <string name="settings_english">Inglés</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_light">Claro</string>
+    <string name="settings_dark">Oscuro</string>
+    <string name="settings_logout">Cerrar sesión</string>
+
+    <!-- Estadísticas -->
+    <string name="stats_count">Has visto X de Y episodios</string>
+    <string name="stats_percent">0 % completado</string>
+
+    <!-- About -->
+    <string name="about_title">Acerca de</string>
+    <string name="about_author">Aplicación desarrollada por Franco Germán Cerullo</string>
+    <string name="about_version">Versión 1.0</string>
+
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_episodes"
+        android:title="@string/menu_episodes" />
+
+    <item
+        android:id="@+id/nav_stats"
+        android:title="@string/menu_stats" />
+
+    <item
+        android:id="@+id/nav_settings"
+        android:title="@string/menu_settings" />
+
+    <item
+        android:id="@+id/nav_about"
+        android:title="@string/menu_about" />
+
+</menu>
+
